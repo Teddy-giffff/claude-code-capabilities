@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Silk City Electric | Electrician in Lafayette, CO</title>
+<meta name="description" content="Silk City Electric is a local electrician in Lafayette, Colorado. Call (303) 304-9813 for residential electrical work, repairs, lighting and upgrades.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Electrician",
+  "name": "Silk City Electric",
+  "telephone": "+1-303-304-9813",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1075 Delta Dr",
+    "addressLocality": "Lafayette",
+    "addressRegion": "CO",
+    "postalCode": "80026",
+    "addressCountry": "US"
+  }
+}
+</script>
+<style>
+  :root {
+    --ink: #0d1626;
+    --ink-2: #16223a;
+    --paper: #f6f4ef;
+    --white: #ffffff;
+    --volt: #ffc629;
+    --volt-deep: #e5a800;
+    --muted: #5b6577;
+    --line: #e3e0d8;
+    --radius: 14px;
+    --max: 1160px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: Inter, system-ui, -apple-system, Segoe UI, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3 { font-family: Archivo, Inter, sans-serif; line-height: 1.1; margin: 0; letter-spacing: -0.02em; }
+  a { color: inherit; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 14px 22px; border-radius: 999px;
+    font-weight: 600; font-size: 16px; text-decoration: none;
+    transition: transform .15s ease, background .15s ease, box-shadow .15s ease;
+    white-space: nowrap;
+  }
+  .btn svg { width: 18px; height: 18px; flex: none; }
+  .btn-volt { background: var(--volt); color: var(--ink); box-shadow: 0 6px 20px -6px rgba(255,198,41,.6); }
+  .btn-volt:hover { background: var(--volt-deep); transform: translateY(-1px); }
+  .btn-ghost { color: var(--white); border: 1.5px solid rgba(255,255,255,.3); }
+  .btn-ghost:hover { border-color: var(--white); }
+  .btn-dark { background: var(--ink); color: var(--white); }
+  .btn-dark:hover { background: var(--ink-2); transform: translateY(-1px); }
+  .btn-outline { border: 1.5px solid var(--ink); color: var(--ink); }
+  .btn-outline:hover { background: var(--ink); color: var(--white); }
+
+  /* Header */
+  header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(13,22,38,.92);
+    backdrop-filter: saturate(140%) blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,.08);
+  }
+  .nav { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+  .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--white); }
+  .logo-mark {
+    width: 40px; height: 40px; border-radius: 10px; background: var(--volt);
+    display: grid; place-items: center;
+  }
+  .logo-mark svg { width: 22px; height: 22px; }
+  .logo-text { font-family: Archivo, sans-serif; font-weight: 800; font-size: 19px; letter-spacing: -0.01em; line-height: 1; }
+  .logo-text small { display: block; font-family: Inter, sans-serif; font-weight: 500; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.55); margin-top: 4px; }
+  .nav-links { display: flex; align-items: center; gap: 28px; }
+  .nav-links a.link { color: rgba(255,255,255,.75); text-decoration: none; font-size: 15px; font-weight: 500; }
+  .nav-links a.link:hover { color: var(--white); }
+  .nav .btn { padding: 10px 18px; font-size: 15px; }
+
+  /* Hero */
+  .hero {
+    position: relative; overflow: hidden;
+    background: radial-gradient(1200px 600px at 85% -10%, #24375c 0%, transparent 60%), var(--ink);
+    color: var(--white);
+    padding: 96px 0 112px;
+  }
+  .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: center; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 6px 14px 6px 8px; border-radius: 999px;
+    background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.12);
+    font-size: 14px; color: rgba(255,255,255,.85);
+  }
+  .eyebrow .dot { width: 22px; height: 22px; border-radius: 50%; background: var(--volt); display: grid; place-items: center; }
+  .eyebrow .dot svg { width: 12px; height: 12px; }
+  .hero h1 { font-size: clamp(42px, 6vw, 72px); font-weight: 800; margin: 22px 0 20px; }
+  .hero h1 em { font-style: normal; color: var(--volt); }
+  .hero p.lede { font-size: 19px; color: rgba(255,255,255,.72); max-width: 540px; margin: 0 0 34px; }
+  .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+  .hero-meta { display: flex; gap: 28px; margin-top: 44px; flex-wrap: wrap; }
+  .hero-meta div { font-size: 14px; color: rgba(255,255,255,.6); }
+  .hero-meta strong { display: block; font-family: Archivo, sans-serif; font-size: 22px; color: var(--white); }
+  .stars { color: var(--volt); letter-spacing: 2px; }
+
+  .hero-card {
+    position: relative;
+    background: linear-gradient(160deg, #1d2c49, #121c30);
+    border: 1px solid rgba(255,255,255,.1);
+    border-radius: 22px; padding: 32px;
+    box-shadow: 0 30px 60px -20px rgba(0,0,0,.5);
+  }
+  .hero-card h3 { font-size: 22px; margin-bottom: 6px; }
+  .hero-card .sub { color: rgba(255,255,255,.6); font-size: 15px; margin-bottom: 22px; }
+  .hc-row { display: flex; gap: 14px; align-items: flex-start; padding: 14px 0; border-top: 1px solid rgba(255,255,255,.08); }
+  .hc-row svg { width: 20px; height: 20px; flex: none; color: var(--volt); margin-top: 2px; }
+  .hc-row span { font-size: 15px; color: rgba(255,255,255,.85); }
+  .hc-row a { text-decoration: none; }
+  .hc-row a:hover { color: var(--volt); }
+  .open-pill { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: #7be39a; }
+  .open-pill::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #3ccf6b; box-shadow: 0 0 0 4px rgba(60,207,107,.2); }
+  .hero-card .btn { width: 100%; justify-content: center; margin-top: 18px; }
+
+  .bolt-bg {
+    position: absolute; right: -120px; bottom: -160px; width: 520px; opacity: .05; pointer-events: none;
+  }
+
+  /* Sections */
+  section { padding: 96px 0; }
+  .section-head { max-width: 640px; margin-bottom: 48px; }
+  .kicker { font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--volt-deep); margin-bottom: 14px; }
+  .section-head h2 { font-size: clamp(32px, 4vw, 46px); font-weight: 800; }
+  .section-head p { color: var(--muted); font-size: 18px; margin: 16px 0 0; }
+
+  /* Services */
+  .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .svc {
+    background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 28px; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  }
+  .svc:hover { transform: translateY(-3px); box-shadow: 0 18px 40px -20px rgba(13,22,38,.25); border-color: #d4cfc3; }
+  .svc-icon { width: 48px; height: 48px; border-radius: 12px; background: var(--ink); color: var(--volt); display: grid; place-items: center; margin-bottom: 20px; }
+  .svc-icon svg { width: 24px; height: 24px; }
+  .svc h3 { font-size: 20px; margin-bottom: 8px; }
+  .svc p { color: var(--muted); margin: 0; font-size: 15.5px; }
+
+  /* Why */
+  .why { background: var(--white); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .why-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 64px; align-items: center; }
+  .rating-panel {
+    background: var(--ink); color: var(--white); border-radius: 22px; padding: 44px;
+    position: relative; overflow: hidden;
+  }
+  .rating-panel .big { font-family: Archivo, sans-serif; font-size: 96px; font-weight: 800; line-height: 1; }
+  .rating-panel .stars { font-size: 26px; margin: 10px 0 8px; }
+  .rating-panel p { color: rgba(255,255,255,.65); margin: 0 0 26px; }
+  .rating-panel .btn { position: relative; }
+  .rating-panel::after {
+    content: ""; position: absolute; right: -60px; top: -60px; width: 220px; height: 220px;
+    border-radius: 50%; background: radial-gradient(circle, rgba(255,198,41,.25), transparent 70%);
+  }
+  .points { display: grid; gap: 26px; }
+  .point { display: flex; gap: 18px; }
+  .point .num {
+    flex: none; width: 40px; height: 40px; border-radius: 50%;
+    background: #fff4d1; color: #8a6400; font-family: Archivo, sans-serif; font-weight: 800;
+    display: grid; place-items: center;
+  }
+  .point h3 { font-size: 19px; margin-bottom: 4px; }
+  .point p { margin: 0; color: var(--muted); }
+
+  /* Area */
+  .area-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: stretch; }
+  .map {
+    border-radius: 22px; overflow: hidden; border: 1px solid var(--line); min-height: 380px; background: #ddd;
+  }
+  .map iframe { width: 100%; height: 100%; min-height: 380px; border: 0; display: block; }
+  .towns { display: flex; flex-wrap: wrap; gap: 10px; margin: 26px 0 32px; }
+  .towns span {
+    padding: 8px 16px; border-radius: 999px; background: var(--white); border: 1px solid var(--line);
+    font-size: 15px; font-weight: 500;
+  }
+  .towns span.home { background: var(--ink); color: var(--white); border-color: var(--ink); }
+
+  /* CTA */
+  .cta {
+    background: var(--volt); padding: 72px 0;
+  }
+  .cta-inner { display: flex; justify-content: space-between; align-items: center; gap: 32px; flex-wrap: wrap; }
+  .cta h2 { font-size: clamp(30px, 4vw, 44px); font-weight: 800; max-width: 620px; }
+  .cta p { margin: 10px 0 0; font-size: 18px; color: #3b3110; }
+  .cta-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+
+  /* Footer */
+  footer { background: var(--ink); color: rgba(255,255,255,.65); padding: 64px 0 32px; font-size: 15px; }
+  .foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 40px; padding-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,.1); }
+  footer h4 { color: var(--white); font-family: Archivo, sans-serif; font-size: 15px; margin: 0 0 14px; letter-spacing: .02em; }
+  footer a { text-decoration: none; }
+  footer a:hover { color: var(--volt); }
+  footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+  .foot-bottom { padding-top: 24px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 13px; }
+
+  /* Mobile call bar */
+  .callbar { display: none; }
+
+  @media (max-width: 960px) {
+    .hero-grid, .why-grid, .area-grid { grid-template-columns: 1fr; }
+    .services-grid { grid-template-columns: 1fr 1fr; }
+    .foot-grid { grid-template-columns: 1fr 1fr; }
+    .nav-links a.link { display: none; }
+    .hero { padding: 64px 0 80px; }
+  }
+  @media (max-width: 620px) {
+    .services-grid { grid-template-columns: 1fr; }
+    .foot-grid { grid-template-columns: 1fr; }
+    section { padding: 72px 0; }
+    .hero p.lede { font-size: 17px; }
+    .rating-panel { padding: 32px; }
+    .rating-panel .big { font-size: 76px; }
+    .nav .btn span { display: none; }
+    .callbar {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+      background: rgba(13,22,38,.96); border-top: 1px solid rgba(255,255,255,.1);
+    }
+    .callbar .btn { justify-content: center; padding: 13px; }
+    footer { padding-bottom: 96px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Reusable icons -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 2 4 13.5h6.5L9 22l10-12.5h-6.6L13.5 2Z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-msg" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></symbol>
+  <symbol id="i-nav" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m3 11 19-9-9 19-2-8-8-2Z"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="Silk City Electric home">
+      <span class="logo-mark"><svg style="color:#0d1626"><use href="#i-bolt"/></svg></span>
+      <span class="logo-text">Silk City Electric<small>Lafayette, Colorado</small></span>
+    </a>
+    <nav class="nav-links">
+      <a class="link" href="#services">Services</a>
+      <a class="link" href="#why">Why us</a>
+      <a class="link" href="#area">Service area</a>
+      <a class="link" href="#contact">Contact</a>
+      <a class="btn btn-volt" href="tel:+13033049813"><svg><use href="#i-phone"/></svg><span>(303) 304-9813</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero">
+    <svg class="bolt-bg" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffc629" d="M13.5 2 4 13.5h6.5L9 22l10-12.5h-6.6L13.5 2Z"/></svg>
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"><svg style="color:#0d1626"><use href="#i-bolt"/></svg></span>Your local electrician in Lafayette, CO</span>
+        <h1>Electrical work done <em>right</em>, the first time.</h1>
+        <p class="lede">From a flickering outlet to a full kitchen lighting upgrade, Silk City Electric brings careful, clean, up-to-code work to homes across Lafayette and the Boulder County area.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-volt" href="tel:+13033049813"><svg><use href="#i-phone"/></svg>Call (303) 304-9813</a>
+          <a class="btn btn-ghost" href="sms:+13033049813"><svg><use href="#i-msg"/></svg>Send a text</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong><span class="stars">★★★★★</span> 5.0</strong>Rated on Google</div>
+          <div><strong>Lafayette</strong>Locally based</div>
+        </div>
+      </div>
+
+      <aside class="hero-card" id="contact" aria-label="Contact details">
+        <h3>Get in touch</h3>
+        <div class="sub">Tell us what's going on and we'll help you sort it out.</div>
+        <div class="hc-row"><svg><use href="#i-phone"/></svg><span><a href="tel:+13033049813">(303) 304-9813</a></span></div>
+        <div class="hc-row"><svg><use href="#i-pin"/></svg><span>1075 Delta Dr<br>Lafayette, CO 80026</span></div>
+        <div class="hc-row"><svg><use href="#i-clock"/></svg><span>Hours: open until 7 PM<br><!-- TODO: add full weekly hours --></span></div>
+        <a class="btn btn-volt" href="tel:+13033049813"><svg><use href="#i-phone"/></svg>Call now</a>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">What we do</div>
+        <h2>Electrical services for your home</h2>
+        <p>Whatever the job, we show up prepared, explain your options clearly, and leave the space as clean as we found it.</p>
+      </div>
+      <div class="services-grid">
+        <article class="svc">
+          <div class="svc-icon"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9l-3.8 3.8Z"/></svg></div>
+          <h3>Repairs &amp; troubleshooting</h3>
+          <p>Dead outlets, tripping breakers, flickering lights and mystery problems, tracked down and fixed safely.</p>
+        </article>
+        <article class="svc">
+          <div class="svc-icon"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.1V17h6v-.2c0-.8.4-1.6 1-2.1A7 7 0 0 0 12 2Z"/></svg></div>
+          <h3>Lighting &amp; fixtures</h3>
+          <p>Recessed lights, under-cabinet kitchen lighting, pendants, ceiling fans, dimmers and outdoor lighting.</p>
+        </article>
+        <article class="svc">
+          <div class="svc-icon"><svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8 7h3M8 12h3M8 17h3M14 7h2M14 12h2M14 17h2"/></svg></div>
+          <h3>Panel upgrades</h3>
+          <p>Replace an outdated or overloaded panel so your home can handle today's appliances and tomorrow's plans.</p>
+        </article>
+        <article class="svc">
+          <div class="svc-icon"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5Z"/></svg></div>
+          <h3>Remodels &amp; additions</h3>
+          <p>Wiring for kitchen and bath remodels, basement finishes and additions, coordinated with your contractor.</p>
+        </article>
+        <article class="svc">
+          <div class="svc-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="16" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M22 11v2M9 9.5 7 12h4l-2 2.5"/></svg></div>
+          <h3>EV chargers</h3>
+          <p>Level 2 charger installation in your garage or driveway, including any circuit or panel work it needs.</p>
+        </article>
+        <article class="svc">
+          <div class="svc-icon"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m9 12 2 2 4-4"/></svg></div>
+          <h3>Outlets, GFCI &amp; safety</h3>
+          <p>New outlets and circuits, GFCI and AFCI protection, smoke detectors and safety inspections.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why -->
+  <section class="why" id="why">
+    <div class="wrap why-grid">
+      <div class="rating-panel">
+        <div class="big">5.0</div>
+        <div class="stars">★★★★★</div>
+        <p>Rated 5.0 by every customer who has reviewed us on Google.</p>
+        <a class="btn btn-volt" href="https://www.google.com/maps/search/?api=1&query=Silk+City+Electric+1075+Delta+Dr+Lafayette+CO+80026" target="_blank" rel="noopener">Read our Google reviews</a>
+      </div>
+      <div>
+        <div class="section-head" style="margin-bottom:36px">
+          <div class="kicker">Why Silk City</div>
+          <h2>A local electrician who treats your home like their own</h2>
+        </div>
+        <div class="points">
+          <div class="point"><div class="num">1</div><div><h3>Straight answers</h3><p>We explain what's wrong, what it takes to fix it, and what it'll cost before any work starts.</p></div></div>
+          <div class="point"><div class="num">2</div><div><h3>Safe, code-compliant work</h3><p>Every job is done to code, so it's safe for your family and ready for inspection.</p></div></div>
+          <div class="point"><div class="num">3</div><div><h3>Right here in Lafayette</h3><p>We're based on Delta Drive, so we're never far from your neighborhood.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Area -->
+  <section id="area">
+    <div class="wrap area-grid">
+      <div>
+        <div class="section-head" style="margin-bottom:0">
+          <div class="kicker">Service area</div>
+          <h2>Serving Lafayette and nearby communities</h2>
+          <p>Based at 1075 Delta Dr in Lafayette. Not sure if we cover your area? Give us a call.</p>
+        </div>
+        <div class="towns">
+          <span class="home">Lafayette</span>
+          <span>Louisville</span>
+          <span>Erie</span>
+          <span>Superior</span>
+          <span>Broomfield</span>
+          <span>Boulder</span>
+          <span>Longmont</span>
+        </div>
+        <a class="btn btn-dark" href="https://www.google.com/maps/dir/?api=1&destination=1075+Delta+Dr+Lafayette+CO+80026" target="_blank" rel="noopener"><svg><use href="#i-nav"/></svg>Get directions</a>
+      </div>
+      <div class="map">
+        <iframe title="Map showing Silk City Electric at 1075 Delta Dr, Lafayette, CO" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=1075+Delta+Dr,+Lafayette,+CO+80026&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="wrap cta-inner">
+      <div>
+        <h2>Got an electrical problem or a project in mind?</h2>
+        <p>Call or text and tell us about it.</p>
+      </div>
+      <div class="cta-btns">
+        <a class="btn btn-dark" href="tel:+13033049813"><svg><use href="#i-phone"/></svg>(303) 304-9813</a>
+        <a class="btn btn-outline" href="sms:+13033049813"><svg><use href="#i-msg"/></svg>Text us</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#top" class="logo" style="margin-bottom:16px">
+          <span class="logo-mark"><svg style="color:#0d1626"><use href="#i-bolt"/></svg></span>
+          <span class="logo-text">Silk City Electric<small>Lafayette, Colorado</small></span>
+        </a>
+        <p style="max-width:320px;margin:16px 0 0">A local electrician serving Lafayette, CO and the surrounding Boulder County area.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+13033049813">(303) 304-9813</a></li>
+          <li>1075 Delta Dr<br>Lafayette, CO 80026</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why">Why us</a></li>
+          <li><a href="#area">Service area</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="yr"></span> Silk City Electric. All rights reserved.</span>
+      <span>Lafayette, Colorado</span>
+    </div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-volt" href="tel:+13033049813"><svg><use href="#i-phone"/></svg>Call</a>
+  <a class="btn btn-ghost" href="sms:+13033049813"><svg><use href="#i-msg"/></svg>Text</a>
+</div>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
